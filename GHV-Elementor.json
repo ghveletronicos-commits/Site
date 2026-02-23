@@ -1,0 +1,328 @@
+{
+  "type": "elementor",
+  "version": "0.4",
+  "title": "GHV-Convertido",
+  "page_settings": {
+    "hide_title": "yes",
+    "custom_css": ".hero-gradient { background: linear-gradient(135deg, #102e5c 0%, #1a4b8c 50%, #15325c 100%); } .cta-gradient { background: linear-gradient(135deg, #e38923 0%, #d1751d 100%); } .text-gradient { background: linear-gradient(135deg, #e38923 0%, #d1751d 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }"
+  },
+  "elements": [
+    {
+      "id": "hero_section_container",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "background_background": "classic",
+        "background_color": "#1a4b8c",
+        "background_image": {
+          "url": ""
+        },
+        "custom_css": "selector { background: linear-gradient(135deg, #102e5c 0%, #1a4b8c 50%, #15325c 100%); min-height: 100vh; display: flex; align-items: center; position: relative; overflow: hidden; }",
+        "_padding": {
+          "unit": "px",
+          "top": "120",
+          "right": "20",
+          "bottom": "80",
+          "left": "20",
+          "isLinked": false
+        },
+        "flex_direction": "row",
+        "flex_direction_tablet": "column",
+        "flex_align_items": "center",
+        "flex_gap": {
+          "unit": "px",
+          "column": "50",
+          "row": "50"
+        }
+      },
+      "elements": [
+        {
+          "id": "hero_content_col",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "row": "24"
+            },
+            "width": {
+              "unit": "%",
+              "size": 50
+            },
+            "width_tablet": {
+              "unit": "%",
+              "size": 100
+            }
+          },
+          "elements": [
+            {
+              "id": "hero_title",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Chega de esquecer a chave. Tenha <span style='color: #e38923;'>controle total</span> da sua porta com Fechadura Digital.",
+                "header_size": "h1",
+                "typography_typography": "custom",
+                "typography_font_family": "Montserrat",
+                "typography_font_weight": "800",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 56
+                },
+                "title_color": "#ffffff"
+              }
+            },
+            {
+              "id": "hero_description",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "content": "Instalação profissional em Londrina, garantia com troca em até 24h e suporte técnico presencial.",
+                "typography_typography": "custom",
+                "typography_font_family": "Open Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 18
+                },
+                "text_color": "rgba(255, 255, 255, 0.8)"
+              }
+            },
+            {
+              "id": "hero_list",
+              "elType": "widget",
+              "widgetType": "icon-list",
+              "settings": {
+                "items": [
+                  { "text": "Acesso por senha, biometria, tag ou aplicativo", "selected_icon": { "value": "fas fa-check", "library": "fa-solid" } },
+                  { "text": "Travamento automático – nunca mais volte para conferir a porta", "selected_icon": { "value": "fas fa-check", "library": "fa-solid" } },
+                  { "text": "Multiacesso para toda a família", "selected_icon": { "value": "fas fa-check", "library": "fa-solid" } },
+                  { "text": "Assistência técnica local autorizada", "selected_icon": { "value": "fas fa-check", "library": "fa-solid" } }
+                ],
+                "icon_color": "#e38923",
+                "text_color": "#ffffff"
+              }
+            },
+            {
+              "id": "hero_buttons",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "flex_direction": "row",
+                "flex_gap": { "unit": "px", "column": "16" }
+              },
+              "elements": [
+                {
+                  "id": "hero_cta_1",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Quero minha Fechadura Digital",
+                    "link": { "url": "https://wa.me/5543999999999" },
+                    "background_color": "#e38923",
+                    "typography_font_weight": "700"
+                  }
+                },
+                {
+                  "id": "hero_cta_2",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Falar com Especialista",
+                    "link": { "url": "https://wa.me/5543999999999" },
+                    "button_type": "secondary",
+                    "background_color": "#ffffff",
+                    "text_color": "#1a4b8c"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hero_video_col",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "width": { "unit": "%", "size": 50 },
+            "width_tablet": { "unit": "%", "size": 100 },
+            "flex_justify_content": "center"
+          },
+          "elements": [
+            {
+              "id": "hero_video_widget",
+              "elType": "widget",
+              "widgetType": "video",
+              "settings": {
+                "video_type": "self_hosted",
+                "external_url": "/videos/hero-video.mp4",
+                "autoplay": "yes",
+                "play_on_mobile": "yes",
+                "mute": "yes",
+                "loop": "yes",
+                "show_controls": "",
+                "image_overlay": { "url": "/src/assets/hero-video-poster.jpg" }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "benefits_section",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#f8fafd",
+        "_padding": { "unit": "px", "top": "80", "bottom": "80" },
+        "flex_direction": "column",
+        "flex_align_items": "center"
+      },
+      "elements": [
+        {
+          "id": "benefits_title",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "O que você <span style='color: #e38923;'>ganha</span>",
+            "align": "center",
+            "typography_font_weight": "700"
+          }
+        },
+        {
+          "id": "benefits_grid",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "flex_direction": "row",
+            "flex_gap": { "unit": "px", "column": "30" },
+            "_margin": { "unit": "px", "top": "50" }
+          },
+          "elements": [
+            {
+              "id": "benefit_1",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "background_background": "classic",
+                "background_color": "#ffffff",
+                "_padding": { "unit": "px", "size": "40" },
+                "border_radius": { "unit": "px", "size": "16" },
+                "flex_align_items": "center"
+              },
+              "elements": [
+                { "id": "b1_icon", "elType": "widget", "widgetType": "icon", "settings": { "icon": { "value": "fas fa-key", "library": "fa-solid" }, "primary_color": "#1a4b8c" } },
+                { "id": "b1_title", "elType": "widget", "widgetType": "heading", "settings": { "title": "Liberdade Total", "header_size": "h3", "align": "center" } },
+                { "id": "b1_text", "elType": "widget", "widgetType": "text-editor", "settings": { "content": "Nunca mais esqueça chave no carro ou volte para conferir se trancou a porta.", "align": "center" } }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "models_section",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#ffffff",
+        "_padding": { "unit": "px", "top": "80", "bottom": "80" }
+      },
+      "elements": [
+        {
+          "id": "models_title",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": { "title": "Nossos <span style='color: #e38923;'>Modelos</span>", "align": "center" }
+        },
+        {
+          "id": "models_grid",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "flex_direction": "row",
+            "flex_gap": { "unit": "px", "column": "20" }
+          },
+          "elements": [
+            {
+              "id": "model_card_basic",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "background_background": "classic",
+                "background_color": "#1a4b8c",
+                "_padding": { "unit": "px", "size": "40" },
+                "border_radius": { "unit": "px", "size": "20" },
+                "box_shadow_box_shadow": { "horizontal": 0, "vertical": 10, "blur": 30, "color": "rgba(0,0,0,0.1)" }
+              },
+              "elements": [
+                { "id": "m1_title", "elType": "widget", "widgetType": "heading", "settings": { "title": "Básico", "title_color": "#ffffff" } },
+                { "id": "m1_price", "elType": "widget", "widgetType": "heading", "settings": { "title": "R$497*", "title_color": "#e38923", "typography_font_size": { "unit": "px", "size": "40" } } },
+                { "id": "m1_button", "elType": "widget", "widgetType": "button", "settings": { "text": "Solicitar Orçamento", "background_color": "#e38923", "width": "100%" } }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faq_section",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#ffffff",
+        "_padding": { "unit": "px", "top": "80", "bottom": "80" }
+      },
+      "elements": [
+        {
+          "id": "faq_title",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": { "title": "Perguntas Frequentes", "align": "center" }
+        },
+        {
+          "id": "faq_accordion",
+          "elType": "widget",
+          "widgetType": "accordion",
+          "settings": {
+            "tabs": [
+              { "tab_title": "Ainda preciso usar chave?", "tab_content": "Alguns modelos possuem chave de emergência, mas o uso diário é totalmente digital." },
+              { "tab_title": "Como funciona a garantia?", "tab_content": "Troca em até 24h para clientes GHV Eletrônicos em Londrina." }
+            ],
+            "border_color": "#dddddd"
+          }
+        }
+      ]
+    },
+    {
+      "id": "footer_section",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#102e5c",
+        "_padding": { "unit": "px", "top": "60", "bottom": "40" }
+      },
+      "elements": [
+        {
+          "id": "footer_grid",
+          "elType": "container",
+          "isInner": true,
+          "settings": { "flex_direction": "row" },
+          "elements": [
+            {
+              "id": "footer_brand",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": { "title": "GHV Eletrônicos", "title_color": "#ffffff" }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
